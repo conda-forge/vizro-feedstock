@@ -7,5 +7,5 @@ github:
 bot:
   automerge: true
   check_solvable: true
-  inspection: update-grayskull
+  inspection: update
   run_deps_from_wheel: true
